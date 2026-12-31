@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 1 / 150 (0.7%)
+- **Completed:** 2 / 150 (1.3%)
 
 ---
 
@@ -116,7 +116,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Surrounded Regions
 - [ ] Rotting Oranges
 - [ ] Walls and Gates
-- [ ] Course Schedule
+- [x] [Course Schedule](./C++/Medium/Course Schedule/)
 - [ ] Course Schedule II
 - [ ] Redundant Connection
 - [ ] Number of Connected Components in an Undirected Graph
