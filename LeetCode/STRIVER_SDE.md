@@ -92,7 +92,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 
 ### 📂 Dynamic Programming & Graphs
 - [ ] Clone Graph
-- [x] [Course Schedule](./C++/Medium/Course Schedule/)
+- [x] [Course Schedule](./C++/Medium/207. Course Schedule/)
 - [ ] Number of Islands
 - [ ] Longest Increasing Subsequence
 - [ ] Longest Common Subsequence

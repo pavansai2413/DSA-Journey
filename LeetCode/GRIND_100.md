@@ -85,7 +85,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 
 ### 📂 Graph & Trie
 - [ ] Number of Islands
-- [x] [Course Schedule](./C++/Medium/Course Schedule/)
+- [x] [Course Schedule](./C++/Medium/207. Course Schedule/)
 - [ ] Implement Trie (Prefix Tree)
 
 ### 📂 Dynamic Programming
