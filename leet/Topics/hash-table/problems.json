@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-30T07:29:30.310Z",
+  "updatedAt": "2027-01-01T14:48:42.559Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "leet/0001-two-sum/0001-two-sum.cpp",
           "sha": "bf23e68de58f380faeb6b6c5b3c9912955136555",
           "lastSyncedAt": "2026-12-30T07:29:30.310Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "leet/0217-contains-duplicate/",
+      "readmePath": "leet/0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0217-contains-duplicate.cpp",
+          "path": "leet/0217-contains-duplicate/0217-contains-duplicate.cpp",
+          "sha": "ae1a23814395df97ea5db491a218b1540475ebe8",
+          "lastSyncedAt": "2027-01-01T14:48:42.559Z"
         }
       ]
     }
