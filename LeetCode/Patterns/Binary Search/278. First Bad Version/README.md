@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/first-bad-version/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
 ### 💡 Tags
 Binary Search, Interactive
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
-- **Memory:** 8.4 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
