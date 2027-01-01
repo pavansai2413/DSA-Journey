@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search",
+    "name": "Binary Search",
+    "tagId": "11"
+  },
+  "updatedAt": "2027-01-01T05:57:30.650Z",
+  "problems": [
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "leet/0278-first-bad-version/",
+      "readmePath": "leet/0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0278-first-bad-version.cpp",
+          "path": "leet/0278-first-bad-version/0278-first-bad-version.cpp",
+          "sha": "5c4f5898dc8b8c6259c1691ece82418cbe165a6e",
+          "lastSyncedAt": "2027-01-01T05:57:30.650Z"
+        }
+      ]
+    }
+  ]
+}
