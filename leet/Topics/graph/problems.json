@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-31T06:48:34.447Z",
+  "updatedAt": "2027-01-01T06:39:12.389Z",
   "problems": [
     {
       "frontendId": "207",
@@ -24,6 +24,26 @@
           "path": "leet/0207-course-schedule/0207-course-schedule.cpp",
           "sha": "5866153a3d8309805a4e017cb9abeb490f4c336c",
           "lastSyncedAt": "2026-12-31T06:48:34.447Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "210",
+      "title": "Course Schedule II",
+      "slug": "course-schedule-ii",
+      "problemName": "0210-course-schedule-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/",
+      "folderPath": "leet/0210-course-schedule-ii/",
+      "readmePath": "leet/0210-course-schedule-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0210-course-schedule-ii.cpp",
+          "path": "leet/0210-course-schedule-ii/0210-course-schedule-ii.cpp",
+          "sha": "167cf168483e616e39967a55a2543d8ca128bd3d",
+          "lastSyncedAt": "2027-01-01T06:39:12.389Z"
         }
       ]
     }
