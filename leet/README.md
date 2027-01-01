@@ -5,47 +5,50 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 2 | 2 | 0 |
+| 6 | 3 | 3 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 2 |
+| 3 days | 3 days | 3 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 1 | 25% |
-| Binary Search Tree | 1 | 25% |
-| Binary Tree | 1 | 25% |
-| Breadth-First Search | 1 | 25% |
-| Depth-First Search | 1 | 25% |
-| Directed Acyclic Graph | 1 | 25% |
-| Graph Theory | 1 | 25% |
-| Hash Table | 1 | 25% |
-| Math | 1 | 25% |
-| Topological Sort | 1 | 25% |
+| Breadth-First Search | 2 | 33% |
+| Depth-First Search | 2 | 33% |
+| Graph Theory | 2 | 33% |
+| Topological Sort | 2 | 33% |
+| Array | 1 | 17% |
+| Binary Search | 1 | 17% |
+| Binary Search Tree | 1 | 17% |
+| Binary Tree | 1 | 17% |
+| Directed Acyclic Graph | 1 | 17% |
+| Hash Table | 1 | 17% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 1 |
+| [Binary Search](Topics/binary-search/) | 1 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 1 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 2 |
+| [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
-| [Graph Theory](Topics/graph/) | 1 |
+| [Graph Theory](Topics/graph/) | 2 |
 | [Hash Table](Topics/hash-table/) | 1 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Math](Topics/math/) | 1 |
-| [Topological Sort](Topics/topological-sort/) | 1 |
+| [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 1 |
 <!---LeetHub Summary End-->
