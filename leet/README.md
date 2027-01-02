@@ -5,34 +5,35 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 8 | 5 | 3 | 0 |
+| 9 | 6 | 3 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 3 days | 3 |
+| 4 days | 4 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 1 |
 | 2027-01-01 | 4 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 3 | 38% |
-| Breadth-First Search | 3 | 38% |
-| Depth-First Search | 3 | 38% |
-| Graph Theory | 2 | 25% |
-| Hash Table | 2 | 25% |
-| Topological Sort | 2 | 25% |
-| Binary Search | 1 | 13% |
-| Binary Search Tree | 1 | 13% |
-| Binary Tree | 1 | 13% |
-| Directed Acyclic Graph | 1 | 13% |
+| Array | 3 | 33% |
+| Breadth-First Search | 3 | 33% |
+| Depth-First Search | 3 | 33% |
+| Hash Table | 3 | 33% |
+| Graph Theory | 2 | 22% |
+| Topological Sort | 2 | 22% |
+| Binary Search | 1 | 11% |
+| Binary Search Tree | 1 | 11% |
+| Binary Tree | 1 | 11% |
+| Directed Acyclic Graph | 1 | 11% |
 
 ## Topics
 
@@ -46,11 +47,12 @@ Contains topicwise list of solved problems.
 | [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Graph Theory](Topics/graph/) | 2 |
-| [Hash Table](Topics/hash-table/) | 2 |
+| [Hash Table](Topics/hash-table/) | 3 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Math](Topics/math/) | 1 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
+| [String](Topics/string/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tree](Topics/tree/) | 1 |
 <!---LeetHub Summary End-->
